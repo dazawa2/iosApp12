@@ -1,0 +1,1226 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "**Поэтому необходимо придерживаться здорового, сбалансированного питания.**" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "**Therefore, it is essential to maintain a healthy, balanced diet.**"
+          }
+        }
+      }
+    },
+    "**Только углеводы способны вызывать повышение уровня сахара в крови.**" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "**Only carbohydrates can cause an increase in blood sugar levels.**"
+          }
+        }
+      }
+    },
+    "/ 1г" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "/ 1g"
+          }
+        }
+      }
+    },
+    "%lld" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld"
+          }
+        }
+      }
+    },
+    "%lld видов" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld types"
+          }
+        }
+      }
+    },
+    "%lld ккал" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld kcal"
+          }
+        }
+      }
+    },
+    "•" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "•"
+          }
+        }
+      }
+    },
+    "• %@" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "• %@"
+          }
+        }
+      }
+    },
+    "© 2026 Диабет и Диета" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "© 2026 Diabetes and Diet"
+          }
+        }
+      }
+    },
+    "< 7%" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "< 7%"
+          }
+        }
+      }
+    },
+    "=" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "="
+          }
+        }
+      }
+    },
+    "⚠️ При избыточном весе следует уменьшить содержание жирных продуктов в рационе" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "⚠️ If you are overweight, you should reduce the amount of fatty foods in your diet"
+          }
+        }
+      }
+    },
+    "✓" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "✓"
+          }
+        }
+      }
+    },
+    "1 ккал = 4,2 кДж (килоджоуля)" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 kcal = 4.2 kJ (kilojoules)"
+          }
+        }
+      }
+    },
+    "1 ХЕ" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 ХЕ"
+          }
+        }
+      }
+    },
+    "4.0 - 5.5 ммоль/л" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "4.0 - 5.5 mmol/L"
+          }
+        }
+      }
+    },
+    "10-12 г углеводов" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "10-12 g Kohlenhydrate"
+          }
+        }
+      }
+    },
+    "HbA1c" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HbA1c"
+          }
+        }
+      }
+    },
+    "ℹ️ Стандартная порция данных продуктов не приводит к повышению уровня сахара в крови" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ℹ️ Standard portion of product data does not lead to an increase in blood sugar levels"
+          }
+        }
+      }
+    },
+    "Безалкогольные напитки" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Non-alcoholic drinks"
+          }
+        }
+      }
+    },
+    "Безопасность данных" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Data Security"
+          }
+        }
+      }
+    },
+    "Белковые продукты (50-150 ккал/100г)" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Protein products (50-150 kcal/100g)"
+          }
+        }
+      }
+    },
+    "В программе «Диабет и диета» были использованы материалы научного эндокринологического центра \"Росмедтехнологии\" и частично сайта diabet-calc.ru" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In the program \"Diabetes and Diet,\" materials from the scientific endocrinology centre \"Rosmedtechnologii\" and partially from the website diabet-calc.ru were used."
+          }
+        }
+      }
+    },
+    "Важно знать!" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Важно знать!"
+          }
+        }
+      }
+    },
+    "Важно!" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Важно!"
+          }
+        }
+      }
+    },
+    "Ваши данные хранятся локально на устройстве и не передаются третьим лицам." : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your data is stored locally on the device and is not shared with third parties."
+          }
+        }
+      }
+    },
+    "Версия 1.0.0" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Version 1.0.0"
+          }
+        }
+      }
+    },
+    "Вес, кг" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Weight, kg"
+          }
+        }
+      }
+    },
+    "Внешний вид" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Appearance"
+          }
+        }
+      }
+    },
+    "Возраст" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Age"
+          }
+        }
+      }
+    },
+    "Все медицинские данные зашифрованы и защищены. Мы не собираем персональную информацию без вашего согласия." : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "All medical data is encrypted and secure. We do not collect personal information without your consent."
+          }
+        }
+      }
+    },
+    "Все продукты (%lld)" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "All products (%lld)"
+          }
+        }
+      }
+    },
+    "Выберите раздел" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Select a section"
+          }
+        }
+      }
+    },
+    "Выберите тему оформления" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Select a theme"
+          }
+        }
+      }
+    },
+    "Высококалорийные продукты (>150 ккал/100г)" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "High-calorie foods (>150 kcal/100g)"
+          }
+        }
+      }
+    },
+    "Гестационный" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gestational"
+          }
+        }
+      }
+    },
+    "ГИ" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ГИ"
+          }
+        }
+      }
+    },
+    "ГИ:" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ГИ:"
+          }
+        }
+      }
+    },
+    "Готово" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Done"
+          }
+        }
+      }
+    },
+    "Далее Вы узнаете, какое количество того или иного продукта соответствует 1 хлебной единице. Вам остается только научиться оценивать их количество в конкретной порции и вводить соответствующую дозу инсулина перед их потреблением." : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Next, you will learn how much of each product corresponds to 1 bread unit. All you need to do is learn to assess their quantity in a specific portion and enter the appropriate dose of insulin before consuming them."
+          }
+        }
+      }
+    },
+    "Данная памятка призвана помочь Вам как можно больше узнать о диабете, чтобы справиться с Вашим заболеванием. Это не означает, что она может заменить собой консультацию у специалиста." : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This guide is intended to help you learn as much as possible about diabetes to manage your condition. It does not mean that it can replace a consultation with a specialist."
+          }
+        }
+      }
+    },
+    "Данные" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Data"
+          }
+        }
+      }
+    },
+    "Данные о здоровье" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Health data"
+          }
+        }
+      }
+    },
+    "Диабет %@" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diabetes %@"
+          }
+        }
+      }
+    },
+    "Диабет и Диета" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diabetes and Diet"
+          }
+        }
+      }
+    },
+    "Для вопросов и предложений: support@diabetdiet.com" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "For questions and suggestions: support@diabetdiet.com"
+          }
+        }
+      }
+    },
+    "Для похудения достаточно диеты на **1500 ккал в день**" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "To lose weight, a diet of **1500 kcal per day** is sufficient"
+          }
+        }
+      }
+    },
+    "до 7.8 ммоль/л" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "up to 7.8 mmol/L"
+          }
+        }
+      }
+    },
+    "Добавляйте продукты и рецепты\nв избранное для быстрого доступа" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add products and recipes to favourites for quick access"
+          }
+        }
+      }
+    },
+    "Если Вы хотите похудеть, обсудите это со специалистом по диабету" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "If you want to lose weight, discuss it with a diabetes specialist"
+          }
+        }
+      }
+    },
+    "Здесь содержится материал, который поможет Вам самостоятельно контролировать заболевание. Введение инсулина является той основой, которая позволяет добиться нормального образа жизни насколько это возможно и предотвратить развитие осложнений, обеспечивая должный контроль вашего заболевания." : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This material contains information that will help you manage your condition independently. The introduction of insulin is the foundation that allows you to achieve a normal lifestyle as much as possible and prevent the development of complications by ensuring proper control of your condition."
+          }
+        }
+      }
+    },
+    "Избранное" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Favorites"
+          }
+        }
+      }
+    },
+    "Избранное пусто" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Favorites is empty"
+          }
+        }
+      }
+    },
+    "Изменить" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Change"
+          }
+        }
+      }
+    },
+    "Имя" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Name"
+          }
+        }
+      }
+    },
+    "Индивидуальный подход" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Individual approach"
+          }
+        }
+      }
+    },
+    "Информация" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Information"
+          }
+        }
+      }
+    },
+    "Источники информации" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Information sources"
+          }
+        }
+      }
+    },
+    "Как снизить калорийность рациона" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "How to reduce the calorie content of your diet"
+          }
+        }
+      }
+    },
+    "Калории" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Calories"
+          }
+        }
+      }
+    },
+    "ккал/100г" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "kcal/100g"
+          }
+        }
+      }
+    },
+    "Кнопка" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Button"
+          }
+        }
+      }
+    },
+    "Кондитерские изделия" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Confectionery"
+          }
+        }
+      }
+    },
+    "Контакты" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Contacts"
+          }
+        }
+      }
+    },
+    "Конфиденциальность" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Confidentiality"
+          }
+        }
+      }
+    },
+    "Крупы, злаки" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Grains, cereals"
+          }
+        }
+      }
+    },
+    "Личные данные" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Personal data"
+          }
+        }
+      }
+    },
+    "Меню" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Menu"
+          }
+        }
+      }
+    },
+    "Молочные продукты" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dairy products"
+          }
+        }
+      }
+    },
+    "Найдено: %lld" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Found: %lld"
+          }
+        }
+      }
+    },
+    "Настройки" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Settings"
+          }
+        }
+      }
+    },
+    "Натощак" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fasting"
+          }
+        }
+      }
+    },
+    "Не повышают сахар" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Do not raise sugar"
+          }
+        }
+      }
+    },
+    "Низкокалорийные продукты (до 50 ккал/100г)" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Low-calorie products (up to 50 kcal/100g)"
+          }
+        }
+      }
+    },
+    "О приложении" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "About the app"
+          }
+        }
+      }
+    },
+    "О программе" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "About the program"
+          }
+        }
+      }
+    },
+    "Обычно в начале лечения инсулином, на каждую хлебную единицу (10 г углеводов) вводится **1 единица инсулина короткого действия**." : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Typically, at the start of insulin treatment, **1 unit of short-acting insulin** is administered for each carbohydrate unit (10 g of carbohydrates)."
+          }
+        }
+      }
+    },
+    "Овощи, бобовые, корнеплоды" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vegetables, legumes, root vegetables"
+          }
+        }
+      }
+    },
+    "Ограничьте потребление **алкоголя** (7 ккал/г)" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Limit your **alcohol** consumption (7 kcal/g)"
+          }
+        }
+      }
+    },
+    "Ограничьте потребление **жиров** (9 ккал/г)" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Limit your intake of **fats** (9 kcal/g)"
+          }
+        }
+      }
+    },
+    "Орехи, сухофрукты, семена" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nuts, dried fruits, seeds"
+          }
+        }
+      }
+    },
+    "Основная информация" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Main Information"
+          }
+        }
+      }
+    },
+    "Отдавайте предпочтение **белковым** и **овощным** продуктам" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prefer **protein** and **vegetable** products"
+          }
+        }
+      }
+    },
+    "Поиск по категориям..." : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Searching by categories..."
+          }
+        }
+      }
+    },
+    "Поиск продуктов..." : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Searching for products..."
+          }
+        }
+      }
+    },
+    "Политика конфиденциальности" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Privacy Policy"
+          }
+        }
+      }
+    },
+    "После еды" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "After eating"
+          }
+        }
+      }
+    },
+    "Поэтому Вам необходимо знать какие продукты могут вызывать повышение уровня сахара в крови, а также научиться оценивать возможное его повышение. К данной категории продуктов с высоким содержанием углеводов относятся:" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Therefore, you need to know which products can cause an increase in blood sugar levels, as well as learn to assess the potential rise. The following category of high-carbohydrate products includes:"
+          }
+        }
+      }
+    },
+    "Предпросмотр" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Preview"
+          }
+        }
+      }
+    },
+    "При потреблении жира, белка или продуктов, которые содержат преимущественно воду, уровень сахара в крови не увеличивается." : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "When consuming fat, protein, or foods that predominantly contain water, blood sugar levels do not increase."
+          }
+        }
+      }
+    },
+    "При потреблении углеводов одновременно с большим количеством жиров или пищевых волокон пищеварение замедляется." : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "When consuming carbohydrates alongside a large amount of fats or dietary fibres, digestion is slowed down."
+          }
+        }
+      }
+    },
+    "При уменьшении потребления углеводов необходимо уменьшить дозу инсулина короткого действия, чтобы избежать развития гипогликемии" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "When reducing carbohydrate intake, it is necessary to decrease the dose of short-acting insulin to avoid the development of hypoglycaemia."
+          }
+        }
+      }
+    },
+    "Приложение предназначено для людей с сахарным диабетом 2 типа. Оно помогает контролировать питание, отслеживать гликемический индекс продуктов и вести здоровый образ жизни." : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The application is designed for people with type 2 diabetes. It helps manage nutrition, track the glycemic index of foods, and maintain a healthy lifestyle."
+          }
+        }
+      }
+    },
+    "Пример: если Вы хотите съесть два небольших яблока, Вам следует ввести две единицы инсулина короткого действия" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Example: if you want to eat two small apples, you should enter two units of short-acting insulin"
+          }
+        }
+      }
+    },
+    "Продукты" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Products"
+          }
+        }
+      }
+    },
+    "Продукты, повышающие сахар" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Products that raise blood sugar"
+          }
+        }
+      }
+    },
+    "Профиль" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Profile"
+          }
+        }
+      }
+    },
+    "Разработчик" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Developer"
+          }
+        }
+      }
+    },
+    "Рекомендации по снижению веса" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Weight loss recommendations"
+          }
+        }
+      }
+    },
+    "Рекомендуемая скорость снижения веса: **500 г в неделю**" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recommended weight loss rate: **500 g per week**"
+          }
+        }
+      }
+    },
+    "Рост, см" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Height, cm"
+          }
+        }
+      }
+    },
+    "Сбалансированное питание" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Balanced nutrition"
+          }
+        }
+      }
+    },
+    "Системная тема будет автоматически меняться в зависимости от настроек вашего устройства." : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The system theme will automatically change based on your device settings."
+          }
+        }
+      }
+    },
+    "Скоро будет доступно" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Coming soon"
+          }
+        }
+      }
+    },
+    "Сохраните историю измерений и приёмов пищи" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Save the history of measurements and meals"
+          }
+        }
+      }
+    },
+    "Спиртные напитки" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alcoholic beverages"
+          }
+        }
+      }
+    },
+    "Тема оформления" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Theme settings"
+          }
+        }
+      }
+    },
+    "Тип" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Type"
+          }
+        }
+      }
+    },
+    "Тип 1" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Type 1"
+          }
+        }
+      }
+    },
+    "Тип 2" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Type 2"
+          }
+        }
+      }
+    },
+    "Тип диабета" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Type of diabetes"
+          }
+        }
+      }
+    },
+    "У каждого человека потребности в инсулине строго индивидуальны, поэтому Вы должны обсудить все эти вопросы со специалистом по диабету." : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Each person's insulin needs are strictly individual, so you should discuss all these issues with a diabetes specialist."
+          }
+        }
+      }
+    },
+    "Уведомления" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Notifications"
+          }
+        }
+      }
+    },
+    "Фрукты (30-100 ккал/100г)" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fruits (30-100 kcal/100g)"
+          }
+        }
+      }
+    },
+    "Фрукты, ягоды" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fruits, berries"
+          }
+        }
+      }
+    },
+    "Хлебные единицы" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Carbohydrate units"
+          }
+        }
+      }
+    },
+    "Хлебобулочные изделия" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bakery products"
+          }
+        }
+      }
+    },
+    "Целевые показатели глюкозы" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Glucose target levels"
+          }
+        }
+      }
+    },
+    "Экспорт" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Export"
+          }
+        }
+      }
+    },
+    "Экспорт данных" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Data export"
+          }
+        }
+      }
+    },
+    "Экспортировать" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Export"
+          }
+        }
+      }
+    },
+    "Энергетическая ценность нутриентов" : {
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nutrient energy value"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.1"
+}

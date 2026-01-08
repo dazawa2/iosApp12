@@ -1,0 +1,7 @@
+TEAM_ID=
+
+PRODUCT_NAME=Diabbetanddieta
+PRODUCT_BUNDLE_IDENTIFIER=com.alexey.diabbetanddieta.Diabbetanddieta$(TEAM_ID)
+
+CURRENT_PROJECT_VERSION=1
+MARKETING_VERSION=1.0
